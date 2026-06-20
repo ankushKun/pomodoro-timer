@@ -1,9 +1,9 @@
 import './style.css'
 
 const MODES = {
-  focus: { label: 'Focus', minutes: 25, color: '#e74c3c' },
-  short: { label: 'Short Break', minutes: 5, color: '#27ae60' },
-  long: { label: 'Long Break', minutes: 15, color: '#3498db' },
+  focus: { label: 'Focus', minutes: 25, color: '#d94f30' },
+  short: { label: 'Short Break', minutes: 5, color: '#4a7c59' },
+  long: { label: 'Long Break', minutes: 15, color: '#5b7fb8' },
 }
 
 let mode = 'focus'
